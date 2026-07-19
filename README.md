@@ -1,2 +1,1 @@
-# css7
-Create a Responsive Stylesheet
+# week2-rd-responsive-hw-starter
